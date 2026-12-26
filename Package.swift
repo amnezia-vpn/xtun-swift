@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Xtun",
-            url: "https://github.com/amnezia-vpn/xtun-swift/releases/download/0.0.2-dev4/Xtun.xcframework.zip",
-            checksum: "85e483561e82e9684ce2a6ee9421850ff908ddf58d1b9536d251fed70ed8c2b4"
+            url: "https://github.com/amnezia-vpn/xtun-swift/releases/download/0.0.2-rc6/Xtun.xcframework.zip",
+            checksum: "3d1f58124b600d54f22ff44f8b9d7e68af50d7de66e1b6480fcb5f128d6b9f22"
         ),
     ]
 )
